@@ -41,7 +41,7 @@ Capture-C.
 
 ## Available data
 | Sequencing project ID | Data type | Platform | Repository name *1 |Repository ID *2| Data release status | Analysis *3|Script Repository|
-|:---------------------:|:---------:|:--------:|:------------------:|:--------------:|:-------------------:|:----------:|:---------------:|
+|:---------------------:|:---------:|:--------:|:------------------:|:--------------:|:-------------------:|:------------------------------:|:---------------:|
 | XXX      | ATAC sequencing | Illumina Miseq | rescomp1: /well/jknight/Irina/ATAC | ???  | NA | analysis with PineChrom, ATAC-Seq pipeline | https://github.com/jknightlab/ATACseq_pipeline |
 | P150493  | ATAC sequencing | Illumina Hiseq2500 | rescomp1: /well/bsgjknight | ???  | NA | analysis with PineChrom and Core's ATAC pipeline | https://github.com/jknightlab/ATACseq_pipeline/tree/master/Core_manuscript |
 
