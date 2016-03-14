@@ -44,7 +44,7 @@ Capture-C.
 |:---------------------:|:---------:|:--------:|:------------------:|:--------------:|:-------------------:|:------------------------------:|:---------------:|
 | XXX      | ATAC sequencing | Illumina Miseq | rescomp1: /well/jknight/Irina/ATAC | ???  | NA | analysis with PineChrom, ATAC-Seq pipeline | https://github.com/jknightlab/ATACseq_pipeline |
 | P150493  | ATAC sequencing | Illumina Hiseq2500 | rescomp1: /well/bsgjknight | ???  | NA | analysis with PineChrom and Core's ATAC pipeline | https://github.com/jknightlab/ATACseq_pipeline/tree/master/Core_manuscript |
-| P160086  | ATAC sequencing AA and psoriasis | Illumina HiSeq400  | /well/jknight/ATACseq_all_projects/Psoriasis/Alicia_analysis/download_Hise4000_P160086| ???| NA | Pinechrom | https://github.com/jknightlab/ATACseq_pipeline |
+| P160086  | ATAC sequencing AS and psoriasis | Illumina HiSeq400  | /well/jknight/ATACseq_all_projects/Psoriasis/Alicia_analysis/download_Hise4000_P160086| ???| NA | Pinechrom | https://github.com/jknightlab/ATACseq_pipeline |
 
 
 - *1 - Name of public data repository to which data has been submitted
