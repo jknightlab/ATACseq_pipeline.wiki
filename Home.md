@@ -31,7 +31,7 @@ Capture-C.
 
 | Sample information           | &nbsp;|
 |:-----------------------------|:------|
-| **Organism**                 | Homo sapience  |
+| **Organism**                 | Homo sapiens  |
 | **Organism part**            | Blood and skin |
 | **Cell type**                | T cells (CD4+ and CD8+), monocytes, keratinocytes and others; K562 (collaboration with the Core) |
 | **Experimental conditions**  | healthy controls and patients |
